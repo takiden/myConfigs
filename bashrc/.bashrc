@@ -54,6 +54,11 @@ alias glp="git log --pretty"
 alias dps="docker ps -a"
 alias dcr="docker compose run --rm"
 
+alias k="kubectl"
+alias h="history | grep"
+alias hr="herdr"
+alias ht="ssh dev@178.104.152.156" # Hetzner server
+
 # nvim path
 PATH="$PATH:/home/takiden/nvim-linux-x86_64/bin"
 
@@ -65,7 +70,7 @@ PATH="$PATH:$(go env GOPATH)/bin"
 
 
 # export PATH="$PATH:/home/takiden/nvim-linux-x86_64/bin:/usr/local/go/bin"
-export PATH
+export PATH="/home/takiden/scratch/ironcore-in-a-box/bin:$PATH"
 
 # Added by Antigravity CLI installer
 export PATH="/home/takiden/.local/bin:$PATH"
