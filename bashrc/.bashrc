@@ -53,6 +53,7 @@ alias glp="git log --pretty"
 # docker commands
 alias dps="docker ps -a"
 alias dcr="docker compose run --rm"
+alias restartPlasma="systemctl --user restart plasma-plasmashell"
 
 alias k="kubectl"
 alias h="history | grep"
@@ -70,7 +71,8 @@ PATH="$PATH:$(go env GOPATH)/bin"
 
 
 # export PATH="$PATH:/home/takiden/nvim-linux-x86_64/bin:/usr/local/go/bin"
-export PATH="/home/takiden/scratch/ironcore-in-a-box/bin:$PATH"
+# export PATH="/home/takiden/scratch/ironcore-in-a-box/bin:$PATH"
+
 
 # Added by Antigravity CLI installer
 export PATH="/home/takiden/.local/bin:$PATH"
@@ -78,8 +80,11 @@ export PATH=$PATH:/usr/local/go/bin
 export PATH=$PATH:$(go env GOPATH)/bin
 
 # Default editor for Antigravity prompt (Ctrl+G) and shell
-export EDITOR="nvim"
-export VISUAL="nvim"
+export EDITOR="$HOME/nvim-linux-x86_64/bin/nvim"
+export VISUAL="$EDITOR"
+
+export LOCAL_UID="$(id -u)"
+export LOCAL_GID="$(id -g)"
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm

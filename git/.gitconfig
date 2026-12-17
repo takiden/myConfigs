@@ -21,3 +21,9 @@
   conflictStyle = zdiff3
 [delta]
     features = rose-pine
+[credential "https://github.com"]
+	helper = 
+	helper = !/snap/gh/751/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/snap/gh/751/gh auth git-credential
